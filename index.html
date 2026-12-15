@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atmosphere | Weather</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="weather-page">
+      <div class="storm-bg">
+        <span class="storm-cloud cloud-one"></span>
+        <span class="storm-cloud cloud-two"></span>
+        <span class="storm-cloud cloud-three"></span>
+        <span class="storm-streak streak-one"></span>
+        <span class="storm-streak streak-two"></span>
+        <span class="storm-streak streak-three"></span>
+      </div>
+      <header class="header">
+        <a href="#" class="logo">ATMOS<span>.</span></a>
+        <span class="header-label">WEATHER EXPERIENCE</span>
+        <div class="status">
+          <span class="status-dot"></span>
+          LIVE WEATHER
+        </div>
+      </header>
+
+      <section class="main-content">
+        <div class="weather-info">
+          <p class="eyebrow">CURRENT WEATHER</p>
+          <p class="location" id="location">
+            <span class="location-icon">📍</span>
+            <span id="cityName">Your location</span>
+          </p>
+
+          <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Search a city..." />
+
+            <button id="searchBtn">SEARCH</button>
+          </div>
+
+          <h1 id="temperature" class="temperature">--<span>°</span></h1>
+          <div class="weather-extras">
+            <div class="weather-extra">
+              <span>DAY / NIGHT</span>
+              <strong id="day-status">--</strong>
+            </div>
+
+            <div class="weather-extra">
+              <span>LOCAL TIME</span>
+              <strong id="local-time">--:--</strong>
+            </div>
+          </div>
+          <div class="weather-details">
+            <div class="detail">
+              <span>HUMIDITY</span>
+              <strong id="humidity">--%</strong>
+            </div>
+
+            <div class="detail">
+              <span>WIND SPEED</span>
+              <strong id="wind-speed">-- km/h</strong>
+            </div>
+
+            <div class="detail">
+              <span>FEELS LIKE</span>
+              <strong id="feels-like">--°</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="visual">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+
+          <div class="weather-circle">
+            <div class="circle-glow"></div>
+            <div class="circle-core"></div>
+          </div>
+
+          <div class="visual-caption">
+            <span>ATMOSPHERIC</span>
+            <span>CONDITIONS</span>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span>ATMOSPHERE / 2026</span>
+        <span>DESIGNED FOR THE SKY.</span>
+      </footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
